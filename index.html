@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Adaptive Rules - Music Streaming App</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="app-header">
+  <div>
+    <h1>Adaptive Rules Demo</h1>
+    <p class="subtitle">A tiny music streaming app that adapts to how you listen</p>
+  </div>
+  <button id="reset-btn" class="reset-btn">Reset Simulation</button>
+</header>
+
+<main class="layout">
+
+  <section class="panel library">
+    <h2>Song Library</h2>
+    <p class="hint">Skip a genre 3x in a row to trigger Rule 1. Loop a song 3x to trigger Rule 2.</p>
+    <div id="library-list"></div>
+  </section>
+
+  <aside class="side-panels">
+
+    <section class="panel now-playing">
+      <h2>Now Playing</h2>
+      <div id="now-playing"></div>
+    </section>
+
+    <section class="panel genre-weights-panel">
+      <h2>Genre Weights</h2>
+      <div id="genre-weights"></div>
+    </section>
+
+    <section class="panel recommended">
+      <h2>Recommended For You</h2>
+      <div id="recommended-list"></div>
+      <div id="because-replayed"></div>
+    </section>
+
+    <section class="panel activity-log">
+      <h2>Adaptation Log</h2>
+      <ul id="log-list"></ul>
+    </section>
+
+  </aside>
+
+</main>
+
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
